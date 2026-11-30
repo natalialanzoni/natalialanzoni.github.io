@@ -83,7 +83,7 @@
     <div class="about">
       <h1>Natalia Fischl-Lanzoni</h1>
       <p class="role">Junior Research Scientist, MIT CSAIL FutureTech</p>
-      <p class="bio">I’m a researcher at MIT FutureTech working on AI safety and measuring AI progress. My research focuses on long-run agentic alignment, monitoring, and interpretability. I completed the ERA:AI Fellowship in technical AI governance, and previously I was a research analyst at the Federal Reserve Bank of New York. Please feel free to get in touch at <a href="mailto:natalia.f.lanzoni@gmail.com">natalia.f.lanzoni@gmail.com</a>.</p>
+      <p class="bio">I’m a researcher at MIT FutureTech working on AI safety and measuring AI progress. My research focuses on long-run agentic alignment, monitoring, and interpretability. I completed the ERA:AI Fellowship in technical AI governance, and previously I was a research analyst at the Federal Reserve Bank of New York. Please feel free to get in touch by <a id="email-link" href="#" data-user="natalia.f.lanzoni" data-domain="gmail.com">email</a>.</p>
       <div class="contact">
         <a href="https://github.com/natalialanzoni">GitHub</a>
         <a href="https://www.linkedin.com/in/natalia-lanzoni-8500ab1b3/">LinkedIn</a>
@@ -215,7 +215,7 @@
       <li class="entry">
         <div class="entry-body">
           <h3>B.A. in Economics</h3>
-          <p class="detail">Barnard College, Columbia University. Phi Beta Kappa, magna cum laude, departmental honors.</p>
+          <p class="detail">Barnard College, Columbia University</p>
         </div>
       </li>
     </ul>
@@ -224,6 +224,15 @@
 </main>
 
 <footer>© 2026 Natalia Fischl-Lanzoni</footer>
+
+<script>
+  // Builds the email address in the browser so it isn't in the page source for scrapers.
+  (function () {
+    var a = document.getElementById('email-link');
+    if (!a) return;
+    a.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain;
+  })();
+</script>
 
 </body>
 </html>
